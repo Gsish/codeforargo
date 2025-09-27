@@ -45,6 +45,9 @@ async def process_files(files: List[UploadFile] = File(...)):
 # Add this class for the query request
 class QueryRequest(BaseModel):
     query: str
+
+
+    
 @app.post("/query")
 def run_query(request: QueryRequest):
     try:
